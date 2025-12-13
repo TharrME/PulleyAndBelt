@@ -1,5 +1,6 @@
 <h1> What is PulleyAndBelt? </h1>
 PulleyAndBelt is a Desktop Utility developed in the C++ Programming language using the QT6 framework. It is also my final project.
+This project was inspired by the website https://www.blocklayer.com/pulley-belteng
 
 
 This project is designed for the analysis of a two-pulley open-belt system.
